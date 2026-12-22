@@ -1,0 +1,34 @@
+@import url('https://fonts.googleapis.com/css2?family=Dancing+Script:wght@700&family=Nunito+Sans:opsz,wght@6..12,500;6..12,600;6..12,700;6..12,800&family=Source+Serif+4:opsz,wght@8..60,700&display=swap');
+/* Màu, chữ và các phần dùng chung cho mọi trang: chỉ sửa ở đây */
+:root{--do:#A30F20;--dodam:#7F0614;--xanh:#12523A;--vangdat:#A86A0C;--vang:#F7D683;--kem:#FFF8EE;--muc:#2f1b1c;--phu:#6d4f4e}
+*{box-sizing:border-box;min-width:0}html{scroll-behavior:smooth}
+body{margin:0;font:500 18px/1.55 'Nunito Sans',Arial,sans-serif;color:var(--muc);background:var(--kem);overflow-x:hidden}
+h1,h2,h3,.ten-kenh{font-family:'Source Serif 4',Georgia,serif;font-weight:700;line-height:1.18;margin:0;text-wrap:balance}
+p{margin:0}img{display:block;max-width:100%}a{color:inherit;text-decoration:none}button{font:inherit;color:inherit;cursor:pointer}
+:focus-visible{outline:3px solid #e8a81c;outline-offset:3px}
+.w{max-width:1360px;margin:auto;padding-inline:32px}
+.viet{font-family:'Dancing Script',cursive;font-weight:700}
+/* Đầu trang */
+.dau{position:relative;overflow:hidden;color:#fff;background:radial-gradient(90% 110% at 50% 45%,#b01226,#96091b 60%,#7c0513)}
+.dau:before{content:"";position:absolute;inset:0;opacity:.55;background:radial-gradient(circle,#ffc9c9 0 3px,#0000 3.6px) 40px 110px/310px 270px,radial-gradient(circle,#ffb7b7 0 2px,#0000 2.6px) 190px 30px/230px 310px,radial-gradient(circle,#ffd9d9 0 4px,#0000 4.6px) 120px 210px/470px 390px;-webkit-mask:radial-gradient(34% 48% at 29% 52%,#0000 88%,#000);mask:radial-gradient(34% 48% at 29% 52%,#0000 88%,#000)}
+.dau>*{position:relative}
+.menu{background:#7f061466;border-bottom:1px solid #e2a45a88;z-index:4}.menu .w{display:flex;align-items:center;gap:52px;min-height:84px}
+.menu .ten-kenh{font-size:34px;color:var(--vang);margin-right:auto;white-space:nowrap}
+.menu nav{display:flex;gap:52px}.menu a{font-weight:700;font-size:19px;white-space:nowrap}.menu nav a,.ve{display:flex;align-items:center;min-height:84px;border-bottom:3px solid #0000}.menu nav a.day,.menu nav a:hover,.ve:hover{border-color:var(--vang)}
+.mo{display:none}
+.canh{position:absolute;top:84px;left:-14px;width:250px;pointer-events:none;z-index:1}.canh.phai{left:auto;right:-14px;transform:scaleX(-1)}
+.thong{position:absolute;pointer-events:none}.tuyet{position:absolute;left:0;right:0;bottom:-1px;width:100%;display:block}
+.bia{display:block;width:100%;aspect-ratio:16/9;object-fit:cover}
+.nut{display:inline-flex;align-items:center;justify-content:center;gap:16px;min-height:60px;border:0;border-radius:99px;font-weight:800;font-size:21px;transition:filter .15s}.nut:hover{filter:brightness(1.08)}
+.nut svg,.xt svg{width:24px;height:14px;flex:none}
+.vangnut{padding:0 44px;color:#6d0713;background:linear-gradient(#ffeaa6,#f8cf6c 55%,#eab648);box-shadow:0 5px 14px #4a000a66,inset 0 1px #fff8}
+.tam{width:0;height:0;border:9px solid #0000;border-left:16px solid;border-right:0;flex:none}
+/* Chân trang */
+footer{background:linear-gradient(#94081a,#7c0513);color:#fff}footer .w{display:grid;grid-template-columns:auto 1fr;gap:56px;align-items:center;padding-block:30px}
+footer .viet{color:var(--vang);font-size:36px;line-height:1.2;display:flex;align-items:center;gap:16px}footer .viet svg{width:42px;height:42px;flex:none}footer p+p{border-left:1px solid #ffffff55;padding-left:56px;font-size:16px;max-width:720px}
+@media(max-width:1000px){.menu .w{min-height:70px}.menu nav a,.ve{min-height:70px}.canh{top:70px;width:170px}footer .w{grid-template-columns:1fr;gap:14px}footer p+p{border:0;padding:0}}
+@media(max-width:700px){body{font-size:17px}.w{padding-inline:18px}.menu .ten-kenh{font-size:24px}.menu .w{min-height:62px;gap:12px}.menu a{font-size:17px}
+.mo{display:grid;place-items:center;width:48px;height:48px;margin-right:-10px;border:0;background:none;color:var(--vang)}.mo svg{width:28px}
+.menu nav{display:none;position:absolute;top:100%;left:0;right:0;background:#7f0614;flex-direction:column;gap:0;padding:4px 18px 10px}.menu nav.hien{display:flex}.menu nav a{min-height:50px}
+.dau:before{display:none}.canh{top:62px;width:92px}.nut{font-size:19px;min-height:56px}footer .viet{font-size:29px}footer .w{padding-block:26px}}
+@media(prefers-reduced-motion:reduce){*{scroll-behavior:auto!important;transition:none!important}}
