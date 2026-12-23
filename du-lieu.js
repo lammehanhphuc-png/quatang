@@ -15,7 +15,8 @@ const KHOA={
 const MA_YT={k20:'NmphlqJ6e3k',k22:'XbbIH6oV3fc',k11:'T2eTFZH__Ug',k12:'wFQQFN-rnhw',k15:'ObYWC9bbPFc',k4:'mxsJSU6T8Io',k17:'JMqSXI8-8f8',k23:'ojLjFQcyjWY',
 k7:'bKMZ2MAf7Xo',k8:'S6l7dvpbgxs',k3:'q0ryQVj5Bn0',k14:'Px9eYrxfg-I',
 k6:'Jpws9On8f_o',k21:'j_sfJsmLqWs',k18:'-5NZifn03gU',k10:'Metv4h2sprQ',k1:'B3CwPV5Wnp4',k16:'7zmXUPx7qgQ',k9:'wPeFcteT7IE',
-k5:'qRBLxi_xN-E',k2:'20rzcu6UhOA',k19:'UuXzSMIgZqM'};
+k5:'qRBLxi_xN-E',k2:'20rzcu6UhOA',k19:'UuXzSMIgZqM',
+t1:'fhji1gc9UzY',t13:'yfD_ICe9NPw',t22:'wzY8Avf989s',t17:'k4OZkOcWn8M',t2:'JPtcTh3Hcew',t4:'8GsxlMvyPHE',t5:'-t3YbqeQ-CY'};
 // Lịch Zoom. Sửa giờ, thêm link ở đây là cả hai trang đổi theo. link để trống thì không hiện nút.
 const LICH=[
 {khoa:'cham-soc',ngay:'Chủ nhật hằng tuần',gio:'20h',buoi:'tối',ten:'Đồng hành hỏi đáp cùng cô Khánh',ai:'Lương dược Nguyễn Thị Quốc Khánh trả lời câu hỏi của các bạn.',phong:'738 1656 9136',mk:'0209',o:'',nut:'Vào phòng Zoom',link:'https://zoom.us/j/73816569136',lai:'Xem lại trên Fanpage cô Khánh',linkLai:'https://www.facebook.com/Luongduoc.QuocKhanh'},
