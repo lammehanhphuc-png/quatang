@@ -5,7 +5,7 @@ const KHOA={
 ['Chăm sóc mỗi ngày',[['k20','Chăm sóc mỗi ngày, cô hướng dẫn từng bước','6:42','TP'],['k22','Xịt và vỗ Rượu Xoa Bóp đúng cách','7:47','D3'],['k11','Sáng dậy cứng cổ gáy','4:31','D4A'],['k12','Chân lạnh khi trời rét','5:58','D4B'],['k15','Ngồi văn phòng mỏi cổ tay, đau lưng','4:14','D4C'],['k4','Mắt mờ, mỏi mắt: chăm sóc từng bước','3:51','D11'],['k17','Mắt, chân, cổ họng: xịt và vỗ thế nào','3:33','D3B'],['k23','Chủ động chăm sóc tim mỗi ngày','2:48','D5B']]],
 ['Ngải cứu và thảo mộc',[['k7','Điếu ngải cứu Diện Khánh Đường','8:38','D6A'],['k8','Hơ ngải cách da bao nhiêu?','5:57','D6B'],['k3','Tự cuốn điếu ngải từ năm 1989','2:41','D6C'],['k14','Cách dùng Hỗn Hợp Đắp Thảo Mộc','2:48','D7']]],
 ['Hiểu đúng về Rượu Xoa Bóp',[['k6','3 chỗ không được xịt','4:58','D5'],['k21','Mẹ bầu và em bé: lưu ý khi dùng','4:20','D5C'],['k18','Chai xịt hay chai có bã?','3:26','D2'],['k10','Pha Rượu Xoa Bóp từ hộp cốt','1:50','D10'],['k1','Khác chai ở nhà thuốc chỗ nào?','4:02','D1C'],['k16','Vì sao từ trẻ con đến người già dùng được?','4:01','D9'],['k9','Cây thuốc sạch ở châu Âu','3:53','D8']]],
-['Chuyện nghề của cô',[['k5','40 năm làm nghề','7:34','D1'],['k2','7 năm làm ra chai Rượu đầu tiên','6:49','D1B'],['k19','Câu chuyện học viên cô nhớ mãi','5:58','D12']]]]},
+['Chuyện nghề của cô',[['k5','40 năm làm nghề','7:16','D1'],['k2','7 năm làm ra chai Rượu đầu tiên','5:01','D1B'],['k19','Câu chuyện học viên cô nhớ mãi','5:58','D12']]]]},
 'tu-massage':{ten:'Tự massage tại nhà',mo:'Bắt đầu từ đôi tay của mình và những thứ quen thuộc như gừng, dầu dừa, ngải cứu. Thầy Thuốc Tự Thân hướng dẫn từng bước, người mới cũng dễ làm theo.',bia:'t24',nguon:V2,nhom:[
 ['Đánh thức khả năng tự chăm sóc cơ thể',[['t1','Học cách làm thầy thuốc của chính mình','4:04','01_thay-thuoc-tu-than_xong'],['t13','Sự cố giữa bão tuyết Himalaya','4:58','03_gach-mat-himalaya_xong'],['t22','Quay cổ tay tại chỗ','9:41','09_quay-co-tay_xong'],['t17','Chăm sóc tai mũi họng bằng 1 động tác','6:57','07_massage-tai-co_xong']]],
 ['Tự chăm sóc sức khoẻ tại nhà mỗi ngày',[['t2','Hơ ngải cứu ở rốn','11:12','10_ho-ngai-cuu-ron_xong'],['t4','Một chai dầu dừa lô hội, cả nhà dùng được','8:17','11_dau-dua-lo-hoi_xong'],['t5','Gừng nướng muối buổi tối','12:27','12_gung-nuong-muoi_xong']]]]},
@@ -15,7 +15,7 @@ const KHOA={
 const MA_YT={k20:'NmphlqJ6e3k',k22:'XbbIH6oV3fc',k11:'T2eTFZH__Ug',k12:'wFQQFN-rnhw',k15:'ObYWC9bbPFc',k4:'mxsJSU6T8Io',k17:'JMqSXI8-8f8',k23:'ojLjFQcyjWY',
 k7:'bKMZ2MAf7Xo',k8:'S6l7dvpbgxs',k3:'q0ryQVj5Bn0',k14:'Px9eYrxfg-I',
 k6:'Jpws9On8f_o',k21:'j_sfJsmLqWs',k18:'-5NZifn03gU',k10:'Metv4h2sprQ',k1:'B3CwPV5Wnp4',k16:'7zmXUPx7qgQ',k9:'wPeFcteT7IE',
-k5:'qRBLxi_xN-E',k2:'20rzcu6UhOA',k19:'UuXzSMIgZqM',
+k5:'_RtJ87n4n8M',k2:'P0GY5Dia6yg',k19:'UuXzSMIgZqM',
 t1:'fhji1gc9UzY',t13:'yfD_ICe9NPw',t22:'wzY8Avf989s',t17:'k4OZkOcWn8M',t2:'JPtcTh3Hcew',t4:'8GsxlMvyPHE',t5:'-t3YbqeQ-CY'};
 // Lịch Zoom. Sửa giờ, thêm link ở đây là cả hai trang đổi theo. link để trống thì không hiện nút.
 const LICH=[
