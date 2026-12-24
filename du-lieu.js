@@ -19,7 +19,7 @@ k5:'_RtJ87n4n8M',k2:'P0GY5Dia6yg',k19:'UuXzSMIgZqM',
 t1:'fhji1gc9UzY',t13:'yfD_ICe9NPw',t22:'wzY8Avf989s',t17:'k4OZkOcWn8M',t2:'JPtcTh3Hcew',t4:'8GsxlMvyPHE',t5:'-t3YbqeQ-CY'};
 // Lịch Zoom. Sửa giờ, thêm link ở đây là cả hai trang đổi theo. link để trống thì không hiện nút.
 const LICH=[
-{khoa:'cham-soc',ngay:'Chủ nhật hằng tuần',gio:'20h',buoi:'tối',ten:'Đồng hành hỏi đáp cùng cô Khánh',ai:'Lương dược Nguyễn Thị Quốc Khánh trả lời câu hỏi của các bạn.',phong:'738 1656 9136',mk:'0209',o:'',nut:'Vào phòng Zoom',link:'https://zoom.us/j/73816569136',lai:'Xem lại trên Fanpage cô Khánh',linkLai:'https://www.facebook.com/Luongduoc.QuocKhanh'},
+{khoa:'cham-soc',hinh:'zoom-khanh.webp',ngay:'Chủ nhật hằng tuần',gio:'20h',buoi:'tối',ten:'Đồng hành hỏi đáp cùng cô Khánh',ai:'Lương dược Nguyễn Thị Quốc Khánh trả lời câu hỏi của các bạn.',phong:'738 1656 9136',mk:'0209',o:'',nut:'Vào phòng Zoom',link:'https://zoom.us/j/73816569136',lai:'Xem lại trên Fanpage cô Khánh',linkLai:'https://www.facebook.com/Luongduoc.QuocKhanh'},
 {khoa:'bai-han',ngay:'Thứ Tư hằng tuần',gio:'12h',buoi:'trưa',ten:'Đồng hành hỏi đáp cùng cô Ngọc Anh',ai:'Cô Nguyễn Ngọc Anh trò chuyện và giải đáp cho chị em.',o:'Trên Fanpage của cô',nut:'Vào Fanpage cô Ngọc Anh',link:'https://www.facebook.com/NgocAnhBeauty.iNaDo/'},
 {khoa:'tu-massage',ngay:'Mỗi ngày',gio:'5h',buoi:'sáng',ten:'Zoom Chào buổi sáng',ai:'Dậy sớm một chút, cùng nhau bắt đầu ngày mới.',phong:'9938 668 714',mk:'365',o:'',nut:'Vào phòng Zoom',link:'https://zoom.us/j/9938668714?pwd=zIxIaeFCAUndDTdSuQUYr4Qs2EAg4u.1',lai:'Xem lại trên kênh YouTube',linkLai:'https://www.youtube.com/channel/UCsKhT4nLBj3U02QS2pRKmwQ'}];
 // Khoá nào có ít nhất một mã YouTube thì tự mở trên trang chủ, chưa có thì hiện 'Sắp ra mắt'
