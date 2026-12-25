@@ -22,8 +22,10 @@ const LICH=[
 {khoa:'cham-soc',hinh:'zoom-khanh.webp',ngay:'Chủ nhật hằng tuần',gio:'20h',buoi:'tối',ten:'Đồng hành hỏi đáp cùng cô Khánh',ai:'Lương dược Nguyễn Thị Quốc Khánh trả lời câu hỏi của các bạn.',phong:'738 1656 9136',mk:'0209',o:'',nut:'Vào phòng Zoom',link:'https://zoom.us/j/73816569136',lai:'Xem lại trên Fanpage cô Khánh',linkLai:'https://www.facebook.com/Luongduoc.QuocKhanh'},
 {khoa:'bai-han',ngay:'Thứ Tư hằng tuần',gio:'12h',buoi:'trưa',ten:'Đồng hành hỏi đáp cùng cô Ngọc Anh',ai:'Cô Nguyễn Ngọc Anh trò chuyện và giải đáp cho chị em.',o:'Trên Fanpage của cô',nut:'Vào Fanpage cô Ngọc Anh',link:'https://www.facebook.com/NgocAnhBeauty.iNaDo/'},
 {khoa:'tu-massage',ngay:'Mỗi ngày',gio:'5h',buoi:'sáng',ten:'Zoom Chào buổi sáng',ai:'Dậy sớm một chút, cùng nhau bắt đầu ngày mới.',phong:'9938 668 714',mk:'365',o:'',nut:'Vào phòng Zoom',link:'https://zoom.us/j/9938668714?pwd=zIxIaeFCAUndDTdSuQUYr4Qs2EAg4u.1',lai:'Xem lại trên kênh YouTube',linkLai:'https://www.youtube.com/channel/UCsKhT4nLBj3U02QS2pRKmwQ'}];
-// Khung gửi câu hỏi. link = địa chỉ web app của bảng câu hỏi (bang-cau-hoi/Code.gs); để trống thì khung chưa hiện trên mạng.
-const HOI={khoa:'cham-soc',link:'https://script.google.com/macros/s/AKfycbyou3D7okngGyybJ0Fi1bePQeFCEc6NhPtyhUum6rx_-xWTOcnlG9mEsWb7Lc9qgtnY/exec',so:'0938668714',soDep:'0938 668 714'};
+// Khung gửi câu hỏi dưới video. link = địa chỉ web app của bảng câu hỏi (bang-cau-hoi/Code.gs); để trống thì khung chưa hiện trên mạng.
+const HOTLINE={so:'0938668714',dep:'0938 668 714'};
+const NGOC_ANH={ten:'cô Ngọc Anh',luc:'Cô giải đáp trên Fanpage, 12h trưa thứ Tư hằng tuần.',moi:'Mời bạn vào Fanpage cô Ngọc Anh lúc 12h trưa thứ Tư để nghe cô giải đáp.',link:'https://script.google.com/macros/s/AKfycbykzVl2p2Gi35YmhQJ1JNw_KbTTG2GkEX--nWgWwrnQeDRmcZwecMMlqe39n2f49zvRCQ/exec'};
+const HOI={'cham-soc':{ten:'Bác Khánh',luc:'Bác giải đáp trên Zoom, 20h Chủ nhật hằng tuần.',moi:'Mời bạn vào Zoom lúc 20h Chủ nhật để nghe Bác Khánh giải đáp.',link:'https://script.google.com/macros/s/AKfycbyou3D7okngGyybJ0Fi1bePQeFCEc6NhPtyhUum6rx_-xWTOcnlG9mEsWb7Lc9qgtnY/exec'},'tu-massage':NGOC_ANH,'bai-han':NGOC_ANH};
 // Khoá nào có ít nhất một mã YouTube thì tự mở trên trang chủ, chưa có thì hiện 'Sắp ra mắt'
 const daMo=k=>KHOA[k].nhom.some(n=>n[1].some(b=>MA_YT[b[0]]));
 // Tiến độ lưu trên máy người xem. ?mau=1 hiện tiến độ mẫu để chụp ảnh, không lưu.
