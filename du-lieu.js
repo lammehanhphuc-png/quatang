@@ -37,3 +37,10 @@ const tuyet=(el,n,h,tranh)=>{let s=7;const R=()=>(s=s*16807%2147483647)/21474836
 // Hình vẽ dùng chung: cây thông phủ tuyết, cành thông ở góc
 const cay=(x,y,s)=>`<g transform="translate(${x} ${y}) scale(${s})"><path d="M0-130C14-96 26-84 40-74 30-72 24-72 20-72 34-46 46-38 62-28 48-26 38-26 32-28 46-4 60 6 80 14H-80C-60 6-46-4-32-28-38-26-48-26-62-28-46-38-34-46-20-72-24-72-30-72-40-74-26-84-14-96 0-130z" fill="#1b6a50"/><path d="M0-130C14-96 26-84 40-74 30-72 24-72 20-72 34-46 46-38 62-28 48-26 38-26 32-28 46-4 60 6 80 14H10z" fill="#12513F"/><g fill="#fff"><path d="M0-130C10-106 18-96 28-84 18-92 12-84 4-92-4-82-12-92-28-84-18-96-10-106 0-130z"/></g><path d="M0-148l5 11 12 1-9 8 3 12-11-6-11 6 3-12-9-8 12-1z" fill="#F4D68C"/></g>`;
 const canh=(()=>{const n=(x,y,g,l)=>{let s=`<g transform="translate(${x} ${y}) rotate(${g})"><path d="M0 0H${l}" stroke="#6b4a2a" stroke-width="4" stroke-linecap="round"/>`;for(let i=4;i<l;i+=5){const d=30*(1-i/l*.55);s+=`<path d="M${i} 0l${d*.75} ${-d}M${i} 0l${d*.75} ${d}" stroke="${i%2?'#1f7a5b':'#135a43'}" stroke-width="3" stroke-linecap="round"/>`}return s+'</g>'};return n(-10,20,8,190)+n(-10,0,38,170)+n(10,-10,68,150)+[[66,40,12],[88,56,10],[62,66,11]].map(([x,y,r])=>`<circle cx="${x}" cy="${y}" r="${r}" fill="#d31d36"/><circle cx="${x-r*.3}" cy="${y-r*.35}" r="${r*.28}" fill="#fff" opacity=".8"/>`).join('')})();
+// Sản phẩm dưới khung video: [ảnh, tên, dòng nhỏ, link Shopee]. Chưa có link Shopee thì nút chuyển thành gọi hotline.
+const SAN_PHAM=[
+['sp-ruou','Rượu Xoa Bóp Diện Khánh Đường','Chai 300ml và 500ml','https://s.shopee.vn/3B8fkhSZUM'],
+['sp-dau','Dầu dừa lô hội','Chai 100ml','https://s.shopee.vn/30pFYOTCpL'],
+['sp-ngai','Ngải tự nhiên','Nhang ngải cứu Diện Khánh Đường','https://s.shopee.vn/4fxTXSMrRh'],
+['sp-ong','Ống tự hơ ngải bằng tre','','https://s.shopee.vn/8VAC6r8Jl7'],
+['sp-xuongkhop','Hỗ Trợ Xương Khớp','Hũ 250g','']];
