@@ -1,4 +1,4 @@
-<!doctype html><html lang="vi"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>Khoá học quà tặng</title><link rel="icon" href="trang-tri/bieu-tuong.png"><link rel="stylesheet" href="chung.css?v=3f7b409d"><style>
+<!doctype html><html lang="vi"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>Khoá học quà tặng</title><link rel="icon" href="trang-tri/logo.png"><link rel="apple-touch-icon" href="trang-tri/logo.png"><link rel="stylesheet" href="chung.css?v=c72fad6f"><style>
 .dau{padding-bottom:112px}.dau .than{z-index:2}h1{color:var(--do);font-size:clamp(29px,3.4vw,48px);padding:30px 0 24px;margin-left:104px}.canh{width:210px}
 .g{display:grid;grid-template-columns:1.25fr 1fr;gap:26px;align-items:stretch}
 .vd{position:relative;display:block;width:100%;align-self:start;border:5px solid #f2c763;border-radius:18px;overflow:hidden;aspect-ratio:16/9;background:#3d0009;box-shadow:0 8px 22px #3a000877}.vd img,.vd video{width:100%;height:100%;object-fit:cover;display:block}.vd video{object-fit:contain}.vd iframe{display:block;width:100%;height:100%;border:0}
@@ -38,16 +38,16 @@
 <section class="w"><div class="moi" id="moi"></div></section>
 <div class="cuoi"><svg class="tuyet" viewBox="0 0 1440 120" preserveAspectRatio="none" aria-hidden="true"><path d="M0 50C240 6 480 84 760 60s460-50 680-10v70H0z" fill="#f3cf8a"/><path d="M0 74C260 26 520 106 820 80s420-34 620 0v46H0z" fill="#9c0b1b"/></svg><img src="trang-tri/dao.webp" alt=""></div>
 <footer><div class="w"><p class="viet"><span>Chúc bạn và gia đình năm mới<br>An khang, Sức khoẻ, Bình an, Hạnh phúc!</span></p><p>Nội dung trong khoá học là kinh nghiệm chăm sóc sức khoẻ hằng ngày, không thay thế việc thăm khám và hướng dẫn của bác sĩ.</p></div></footer>
-<script src="du-lieu.js?v=3f7b409d"></script><script>{
+<script src="du-lieu.js?v=c72fad6f"></script><script>{
 const $=i=>document.getElementById(i),q=new URLSearchParams(location.search),k=Object.hasOwn(KHOA,q.get('khoa'))?q.get('khoa'):'cham-soc',K=KHOA[k],B=K.nhom.flatMap(n=>n[1]),xem=daXem(k),bai=i=>B.find(b=>b[0]==i);
 let nay=bai(q.get('bai')||(MAU&&'k11'))||B.find(b=>!xem.has(b[0]))||B[0];
 document.title=K.ten;$('ten').textContent=K.ten;
 const ten='<svg viewBox="0 0 24 14" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M1 7h21M16 1l6 6-6 6"/></svg>',hinh=['hoa-mai','hoa-dao','hoa-mai','hoa-dao'];
 $('d').innerHTML=B.map(b=>`<button data-b="${b[0]}"><span class="q"><i class="tam"></i></span><span>${b[1]}</span><span>${b[2]||''}</span></button>`).join('');
-$('m').innerHTML=K.nhom.map(([t,b],i)=>`<section class="nh"><header><img src="trang-tri/${hinh[i]}.webp" alt=""><h2>${t}</h2>${b.length>4?`<button class="xt" aria-expanded="false"><span>Xem tất cả ${b.length} bài</span>${ten}</button>`:''}</header><div class="l${b.length==3?' ba3':''}">${b.map((x,j)=>`<button data-b="${x[0]}"${j>3?' class="an"':''}><span class="kh"><img class="bia" loading="lazy" src="anh/${x[0]}.jpg?v=3f7b409d" alt=""></span><b>${x[1]}</b><small>${x[2]||''}</small></button>`).join('')}</div></section>`).join('');
+$('m').innerHTML=K.nhom.map(([t,b],i)=>`<section class="nh"><header><img src="trang-tri/${hinh[i]}.webp" alt=""><h2>${t}</h2>${b.length>4?`<button class="xt" aria-expanded="false"><span>Xem tất cả ${b.length} bài</span>${ten}</button>`:''}</header><div class="l${b.length==3?' ba3':''}">${b.map((x,j)=>`<button data-b="${x[0]}"${j>3?' class="an"':''}><span class="kh"><img class="bia" loading="lazy" src="anh/${x[0]}.jpg?v=c72fad6f" alt=""></span><b>${x[1]}</b><small>${x[2]||''}</small></button>`).join('')}</div></section>`).join('');
 function ve(){const n=xem.size,t=B.length;$('so').textContent=`Đã xem ${n}/${t} bài`;$('tt').style.width=n/t*100+'%';$('dang').textContent='Đang xem: '+nay[1];$('danh').textContent=xem.has(nay[0])?'Bỏ đánh dấu':'Đánh dấu đã xem';
 document.querySelectorAll('[data-b]').forEach(e=>{e.classList.toggle('x',xem.has(e.dataset.b));e.classList.toggle('n',e.dataset.b==nay[0])})}
-function chon(b){nay=b;$('bao').textContent='';$('vd').innerHTML=`<img src="anh/${b[0]}.jpg?v=3f7b409d" alt=""><button class="phat" id="phat" aria-label="Xem video"><i><b class="tam"></b></i></button>`;$('phat').onclick=phat;ve()}
+function chon(b){nay=b;$('bao').textContent='';$('vd').innerHTML=`<img src="anh/${b[0]}.jpg?v=c72fad6f" alt=""><button class="phat" id="phat" aria-label="Xem video"><i><b class="tam"></b></i></button>`;$('phat').onclick=phat;ve()}
 // Trên mạng: phát YouTube ngay trong trang. Mở thẳng file trên máy: YouTube không cho nhúng nên phát file ở ổ D.
 const taiMay=location.protocol=='file:',daXong=b=>{xem.add(b[0]);luuXem(k,xem);ve()};let api;
 const taiApi=()=>api||=new Promise((r,l)=>{window.onYouTubeIframeAPIReady=r;const s=document.createElement('script');s.src='https://www.youtube.com/iframe_api';s.onerror=()=>{api=null;s.remove();l()};document.head.append(s)});
@@ -55,7 +55,7 @@ function loiYT(b){if(nay!=b)return;chon(b);const a=document.createElement('a');a
 async function phatYT(b){const o=document.createElement('div');$('vd').replaceChildren(o);try{await taiApi()}catch{return loiYT(b)}if(!o.isConnected)return;
 new YT.Player(o,{host:'https://www.youtube-nocookie.com',width:'100%',height:'100%',videoId:MA_YT[b[0]],playerVars:{autoplay:1,rel:0,playsinline:1,hl:'vi'},events:{onReady:e=>{e.target.getIframe().title=b[1];e.target.playVideo()},onStateChange:e=>{if(e.data==0)daXong(b)},onError:()=>loiYT(b)}})}
 function phat(){const b=nay;if(MA_YT[b[0]]&&!taiMay)return phatYT(b);if(!b[3]||!taiMay){$('bao').textContent='Video bài này đang được cập nhật.';return}
-const v=document.createElement('video');v.controls=true;v.poster=`anh/${b[0]}.jpg?v=3f7b409d`;v.src=K.nguon+b[3]+(k=='cham-soc'?'-FINAL':'')+'.mp4';v.onended=()=>daXong(b);v.onerror=()=>{if(nay==b){chon(b);$('bao').textContent='Chưa mở được video này.'}};$('vd').replaceChildren(v);v.play().catch(()=>{})}
+const v=document.createElement('video');v.controls=true;v.poster=`anh/${b[0]}.jpg?v=c72fad6f`;v.src=K.nguon+b[3]+(k=='cham-soc'?'-FINAL':'')+'.mp4';v.onended=()=>daXong(b);v.onerror=()=>{if(nay==b){chon(b);$('bao').textContent='Chưa mở được video này.'}};$('vd').replaceChildren(v);v.play().catch(()=>{})}
 $('danh').onclick=()=>{xem.has(nay[0])?xem.delete(nay[0]):xem.add(nay[0]);luuXem(k,xem);ve()};
 document.querySelectorAll('[data-b]').forEach(e=>e.onclick=()=>{chon(bai(e.dataset.b));if(e.closest('main'))scrollTo({top:0})});
 document.querySelectorAll('.xt').forEach(e=>e.onclick=()=>{const mo=e.getAttribute('aria-expanded')!='true',l=[...e.closest('.nh').querySelectorAll('.l button')];e.setAttribute('aria-expanded',mo);e.firstElementChild.textContent=mo?'Thu gọn':`Xem tất cả ${l.length} bài`;l.slice(4).forEach(x=>x.classList.toggle('an',!mo))});
